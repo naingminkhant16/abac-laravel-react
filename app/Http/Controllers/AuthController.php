@@ -24,4 +24,10 @@ class AuthController extends Controller
         $request->validate(['email' => 'required|email|exists:users,email', 'password' => 'required|string']);
         return $this->authService->login($request->email, $request->password);
     }
+
+    public function logout(): RedirectResponse
+    {
+        $this->authService->logout();
+        return redirect('/login');
+    }
 }

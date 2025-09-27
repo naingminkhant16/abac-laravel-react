@@ -19,3 +19,16 @@ export interface User {
     updated_at: string;
     [key: string]: unknown; // This allows for additional properties...
 }
+export interface Document {
+    id: number;
+    title: string;
+    content: string;
+    owner: string;
+    department: string;
+    classification_level: string;
+    created_at: string;
+}
+export interface Department {
+    id: number;
+    name: string;
+}
